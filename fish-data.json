@@ -1,0 +1,355 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2024-01-15",
+  "gameConfig": {
+    "baseCoinValue": 100,
+    "maxPondSize": 50,
+    "maxTanks": 10,
+    "waterUpdateRate": 0.016
+  },
+  "fishes": [
+    {
+      "id": "goldfish",
+      "name": "Goldfish",
+      "emoji": "🐠",
+      "rarity": "common",
+      "basePrice": 100,
+      "baseHealth": 80,
+      "growthRate": 0.12,
+      "breedingCooldown": 180,
+      "optimalTemp": 20,
+      "tempRange": [15, 25],
+      "optimalPH": 7.0,
+      "pHRange": [6.5, 7.5],
+      "foodConsumption": 0.08,
+      "description": "Classic beginner fish, hardy and colorful"
+    },
+    {
+      "id": "betta",
+      "name": "Betta Fish",
+      "emoji": "🐟",
+      "rarity": "common",
+      "basePrice": 150,
+      "baseHealth": 85,
+      "growthRate": 0.15,
+      "breedingCooldown": 240,
+      "optimalTemp": 27,
+      "tempRange": [24, 30],
+      "optimalPH": 6.8,
+      "pHRange": [6.0, 7.0],
+      "foodConsumption": 0.07,
+      "description": "Beautiful fighters, territorial but gorgeous"
+    },
+    {
+      "id": "neon_tetra",
+      "name": "Neon Tetra",
+      "emoji": "💫",
+      "rarity": "uncommon",
+      "basePrice": 80,
+      "baseHealth": 60,
+      "growthRate": 0.08,
+      "breedingCooldown": 120,
+      "optimalTemp": 23,
+      "tempRange": [20, 27],
+      "optimalPH": 6.5,
+      "pHRange": [5.5, 7.0],
+      "foodConsumption": 0.04,
+      "description": "Schooling fish with beautiful neon coloring"
+    },
+    {
+      "id": "pleco",
+      "name": "Plecostomus",
+      "emoji": "🦐",
+      "rarity": "uncommon",
+      "basePrice": 120,
+      "baseHealth": 95,
+      "growthRate": 0.20,
+      "breedingCooldown": 300,
+      "optimalTemp": 24,
+      "tempRange": [20, 28],
+      "optimalPH": 6.5,
+      "pHRange": [6.0, 7.5],
+      "foodConsumption": 0.12,
+      "description": "Bottom-dweller, great for tank cleaning"
+    },
+    {
+      "id": "corydoras",
+      "name": "Corydoras Catfish",
+      "emoji": "🐾",
+      "rarity": "uncommon",
+      "basePrice": 90,
+      "baseHealth": 75,
+      "growthRate": 0.10,
+      "breedingCooldown": 180,
+      "optimalTemp": 22,
+      "tempRange": [18, 26],
+      "optimalPH": 6.8,
+      "pHRange": [6.0, 7.5],
+      "foodConsumption": 0.06,
+      "description": "Peaceful bottom-dweller, excellent scavenger"
+    },
+    {
+      "id": "angelfish",
+      "name": "Angelfish",
+      "emoji": "🪶",
+      "rarity": "rare",
+      "basePrice": 250,
+      "baseHealth": 80,
+      "growthRate": 0.14,
+      "breedingCooldown": 200,
+      "optimalTemp": 26,
+      "tempRange": [24, 28],
+      "optimalPH": 6.8,
+      "pHRange": [6.0, 7.0],
+      "foodConsumption": 0.09,
+      "description": "Elegant fish with distinctive triangular shape"
+    },
+    {
+      "id": "discus",
+      "name": "Discus Fish",
+      "emoji": "⭕",
+      "rarity": "rare",
+      "basePrice": 400,
+      "baseHealth": 90,
+      "growthRate": 0.16,
+      "breedingCooldown": 280,
+      "optimalTemp": 28,
+      "tempRange": [26, 30],
+      "optimalPH": 6.5,
+      "pHRange": [5.5, 7.0],
+      "foodConsumption": 0.11,
+      "description": "King of aquarium fish, requires expert care"
+    },
+    {
+      "id": "koi",
+      "name": "Koi",
+      "emoji": "🎨",
+      "rarity": "rare",
+      "basePrice": 350,
+      "baseHealth": 100,
+      "growthRate": 0.18,
+      "breedingCooldown": 350,
+      "optimalTemp": 18,
+      "tempRange": [10, 24],
+      "optimalPH": 7.2,
+      "pHRange": [7.0, 7.5],
+      "foodConsumption": 0.15,
+      "description": "Ornamental carp, graceful and long-lived"
+    },
+    {
+      "id": "arowana",
+      "name": "Silver Arowana",
+      "emoji": "🗡️",
+      "rarity": "epic",
+      "basePrice": 800,
+      "baseHealth": 110,
+      "growthRate": 0.22,
+      "breedingCooldown": 400,
+      "optimalTemp": 26,
+      "tempRange": [24, 28],
+      "optimalPH": 7.0,
+      "pHRange": [6.5, 7.5],
+      "foodConsumption": 0.14,
+      "description": "Prehistoric predator with stunning scales"
+    },
+    {
+      "id": "seahorse",
+      "name": "Seahorse",
+      "emoji": "🌊",
+      "rarity": "epic",
+      "basePrice": 600,
+      "baseHealth": 70,
+      "growthRate": 0.06,
+      "breedingCooldown": 180,
+      "optimalTemp": 20,
+      "tempRange": [18, 22],
+      "optimalPH": 8.0,
+      "pHRange": [7.5, 8.5],
+      "foodConsumption": 0.05,
+      "description": "Graceful and delicate, needs special care"
+    },
+    {
+      "id": "pufferfish",
+      "name": "Pufferfish",
+      "emoji": "🔘",
+      "rarity": "epic",
+      "basePrice": 500,
+      "baseHealth": 85,
+      "growthRate": 0.12,
+      "breedingCooldown": 240,
+      "optimalTemp": 25,
+      "tempRange": [22, 28],
+      "optimalPH": 8.2,
+      "pHRange": [8.0, 8.5],
+      "foodConsumption": 0.08,
+      "description": "Unique personality and inflatable defense"
+    },
+    {
+      "id": "dragonfish",
+      "name": "Dragon Fish",
+      "emoji": "🐉",
+      "rarity": "legendary",
+      "basePrice": 1500,
+      "baseHealth": 120,
+      "growthRate": 0.25,
+      "breedingCooldown": 500,
+      "optimalTemp": 27,
+      "tempRange": [25, 29],
+      "optimalPH": 6.8,
+      "pHRange": [6.5, 7.5],
+      "foodConsumption": 0.18,
+      "description": "Mythical warrior fish with fierce appearance"
+    },
+    {
+      "id": "goldkoi",
+      "name": "Golden Koi",
+      "emoji": "👑",
+      "rarity": "legendary",
+      "basePrice": 2000,
+      "baseHealth": 130,
+      "growthRate": 0.28,
+      "breedingCooldown": 600,
+      "optimalTemp": 18,
+      "tempRange": [12, 24],
+      "optimalPH": 7.2,
+      "pHRange": [7.0, 7.5],
+      "foodConsumption": 0.16,
+      "description": "Rarest and most valuable Koi variant"
+    }
+  ],
+  "rarities": {
+    "common": {
+      "spawnRate": 0.50,
+      "color": "#90EE90",
+      "label": "Common"
+    },
+    "uncommon": {
+      "spawnRate": 0.30,
+      "color": "#87CEEB",
+      "label": "Uncommon"
+    },
+    "rare": {
+      "spawnRate": 0.15,
+      "color": "#DDA0DD",
+      "label": "Rare"
+    },
+    "epic": {
+      "spawnRate": 0.04,
+      "color": "#FFD700",
+      "label": "Epic"
+    },
+    "legendary": {
+      "spawnRate": 0.01,
+      "color": "#FF4500",
+      "label": "Legendary"
+    }
+  },
+  "diseases": [
+    {
+      "id": "fungus",
+      "name": "White Fungus",
+      "emoji": "🍄",
+      "baseInfectionRate": 0.002,
+      "damagePerSecond": 0.3,
+      "cureMedicine": "fungus_cure",
+      "cureCost": 150,
+      "description": "White cottony growth on fish"
+    },
+    {
+      "id": "dropsy",
+      "name": "Dropsy",
+      "emoji": "💧",
+      "baseInfectionRate": 0.001,
+      "damagePerSecond": 0.5,
+      "cureMedicine": "dropsy_cure",
+      "cureCost": 200,
+      "description": "Swelling and fluid retention"
+    },
+    {
+      "id": "ich",
+      "name": "Ich Parasite",
+      "emoji": "⚪",
+      "baseInfectionRate": 0.003,
+      "damagePerSecond": 0.2,
+      "cureMedicine": "ich_cure",
+      "cureCost": 180,
+      "description": "Small white spots on skin"
+    },
+    {
+      "id": "finrot",
+      "name": "Fin Rot",
+      "emoji": "✂️",
+      "baseInfectionRate": 0.0015,
+      "damagePerSecond": 0.15,
+      "cureMedicine": "finrot_cure",
+      "cureCost": 160,
+      "description": "Deterioration of fins and tail"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "fungus_cure",
+      "name": "Fungus Cure",
+      "price": 150,
+      "type": "cure",
+      "cures": "fungus",
+      "efficiency": 0.95
+    },
+    {
+      "id": "dropsy_cure",
+      "name": "Dropsy Cure",
+      "price": 200,
+      "type": "cure",
+      "cures": "dropsy",
+      "efficiency": 0.90
+    },
+    {
+      "id": "ich_cure",
+      "name": "Ich Cure",
+      "price": 180,
+      "type": "cure",
+      "cures": "ich",
+      "efficiency": 0.93
+    },
+    {
+      "id": "finrot_cure",
+      "name": "Fin Rot Cure",
+      "price": 160,
+      "type": "cure",
+      "cures": "finrot",
+      "efficiency": 0.88
+    },
+    {
+      "id": "super_tonic",
+      "name": "Super Tonic",
+      "price": 120,
+      "type": "tonic",
+      "healAmount": 40,
+      "stressReduction": 10
+    },
+    {
+      "id": "stress_relief",
+      "name": "Stress Relief",
+      "price": 100,
+      "type": "tonic",
+      "healAmount": 15,
+      "stressReduction": 25
+    },
+    {
+      "id": "vitamin_boost",
+      "name": "Vitamin Boost",
+      "price": 80,
+      "type": "tonic",
+      "healAmount": 30,
+      "stressReduction": 0
+    },
+    {
+      "id": "revive_potion",
+      "name": "Revive Potion",
+      "price": 500,
+      "type": "tonic",
+      "healAmount": 80,
+      "stressReduction": 5
+    }
+  ]
+}

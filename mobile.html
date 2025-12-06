@@ -1,0 +1,51 @@
+<!-- ui/mobile.html
+     Mobile UI structure for Fish Breeder 3D
+     Top bar with HUD | Main game area | Quick actions + FABs | Bottom nav
+-->
+
+<div class="mobile-ui">
+  <!-- Top bar with coins/gems HUD -->
+  <div class="top-bar">
+    <div class="left">
+      <button class="icon-btn" id="ui-btn-menu">☰</button>
+    </div>
+    <div class="center">
+      <div class="title">Aqua Breeder</div>
+      <div class="sub" id="ui-subtitle">Level 1</div>
+    </div>
+    <div class="right hud">
+      <div class="hud-item" id="ui-coins">💰 1000</div>
+      <div class="hud-item" id="ui-gems">💎 50</div>
+      <div class="hud-item" id="ui-food">🍖 50</div>
+    </div>
+  </div>
+
+  <!-- Main game area (canvas from Three.js renderer lives here) -->
+  <div class="main-area">
+    <!-- Quick action buttons (float above) -->
+    <div class="quick-actions">
+      <button class="qa-btn" id="ui-qa-feed">🍗 Feed</button>
+      <button class="qa-btn" id="ui-qa-water">💧 Treat Water</button>
+      <button class="qa-btn" id="ui-qa-autofeed">⚙️ Auto Feed</button>
+    </div>
+
+    <!-- FAB buttons (bottom-left) -->
+    <div class="fab-row">
+      <button class="fab" id="ui-fab-market" title="Market">🛒</button>
+      <button class="fab secondary" id="ui-fab-gacha" title="Gacha">✨</button>
+      <button class="fab tertiary" id="ui-fab-breed" title="Breed">👶</button>
+    </div>
+  </div>
+
+  <!-- Bottom navigation -->
+  <div class="bottom-nav">
+    <button class="nav-btn active" id="ui-nav-home">🏠 Home</button>
+    <button class="nav-btn" id="ui-nav-tank">🐠 Tank</button>
+    <button class="nav-btn" id="ui-nav-party">👥 Party</button>
+    <button class="nav-btn" id="ui-nav-breeding">🥚 Breed</button>
+    <button class="nav-btn" id="ui-nav-settings">⚙️ Settings</button>
+  </div>
+</div>
+
+<!-- Popup root (for gacha reveals, notifications, etc.) -->
+<div class="ui-popup-root" id="ui-popup-root"></div>
